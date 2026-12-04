@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390">
+  <defs>
+    <!-- TV Body Gradient -->
+    <linearGradient id="tvBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1e30" />
+      <stop offset="50%" stop-color="#141422" />
+      <stop offset="100%" stop-color="#0d0d17" />
+    </linearGradient>
+
+    <!-- Neon Rim Gradient -->
+    <linearGradient id="neonRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+
+    <!-- CRT Screen Glass Gradient -->
+    <radialGradient id="screenBg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#15152b" />
+      <stop offset="65%" stop-color="#0b0c18" />
+      <stop offset="100%" stop-color="#06070f" />
+    </radialGradient>
+
+    <!-- Scanline Beam Gradient -->
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Equalizer Gradient -->
+    <linearGradient id="eqGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+
+    <!-- Fine CRT Scanlines Pattern -->
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-width="1.3" stroke-opacity="0.32" />
+    </pattern>
+
+    <!-- Screen Clip -->
+    <clipPath id="screenClip">
+      <rect x="38" y="50" width="664" height="302" rx="20" />
+    </clipPath>
+
+    <!-- Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style><![CDATA[
+    .mono {
+      font-family: 'Fira Code', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace;
+    }
+    @keyframes scanBeam {
+      0% { transform: translateY(-60px); }
+      100% { transform: translateY(360px); }
+    }
+    @keyframes crtFlicker {
+      0%, 100% { opacity: 1; }
+      48% { opacity: 0.99; }
+      50% { opacity: 0.94; }
+      52% { opacity: 1; }
+      85% { opacity: 0.97; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes ledPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes glitchCyan {
+      0%, 92%, 100% { transform: translate(0, 0); opacity: 0; }
+      94% { transform: translate(-2.5px, 0.5px); opacity: 0.85; }
+      96% { transform: translate(2px, -0.5px); opacity: 0.6; }
+      98% { transform: translate(-1px, 0); opacity: 0; }
+    }
+    @keyframes glitchPink {
+      0%, 92%, 100% { transform: translate(0, 0); opacity: 0; }
+      94% { transform: translate(2.5px, -0.5px); opacity: 0.85; }
+      96% { transform: translate(-2px, 0.5px); opacity: 0.6; }
+      98% { transform: translate(1px, 0); opacity: 0; }
+    }
+    @keyframes eqBar1 { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+    @keyframes eqBar2 { 0%, 100% { transform: scaleY(0.85); } 50% { transform: scaleY(0.25); } }
+    @keyframes eqBar3 { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(0.95); } }
+    @keyframes eqBar4 { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.3); } }
+    @keyframes eqBar5 { 0%, 100% { transform: scaleY(0.3); } 50% { transform: scaleY(0.85); } }
+
+    .beam { animation: scanBeam 4.5s linear infinite; }
+    .screen-content { animation: crtFlicker 6s infinite; }
+    .blink { animation: blink 1s step-end infinite; }
+    .rec-dot { animation: blink 1.2s ease-in-out infinite; }
+    .led { animation: ledPulse 2s ease-in-out infinite; }
+    .glitch-c { animation: glitchCyan 4s infinite; }
+    .glitch-p { animation: glitchPink 4s infinite; }
+    .eq1 { transform-box: fill-box; transform-origin: bottom; animation: eqBar1 0.9s ease-in-out infinite; }
+    .eq2 { transform-box: fill-box; transform-origin: bottom; animation: eqBar2 0.7s ease-in-out infinite; }
+    .eq3 { transform-box: fill-box; transform-origin: bottom; animation: eqBar3 1.1s ease-in-out infinite; }
+    .eq4 { transform-box: fill-box; transform-origin: bottom; animation: eqBar4 0.8s ease-in-out infinite; }
+    .eq5 { transform-box: fill-box; transform-origin: bottom; animation: eqBar5 1.0s ease-in-out infinite; }
+  ]]></style>
+
+  <!-- Retro TV Antennas -->
+  <path d="M405 32 Q430 16 455 32 Z" fill="#25253a" stroke="url(#neonRim)" stroke-width="1.5" />
+  <line x1="422" y1="24" x2="368" y2="8" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="438" y1="24" x2="492" y2="8" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="368" cy="8" r="4.5" fill="#ec4899" filter="url(#glow)" class="led" />
+  <circle cx="492" cy="8" r="4.5" fill="#6366f1" filter="url(#glow)" class="led" />
+
+  <!-- TV Feet -->
+  <rect x="95" y="372" width="54" height="12" rx="4" fill="#1e1e30" stroke="#6366f1" stroke-width="1" />
+  <rect x="711" y="372" width="54" height="12" rx="4" fill="#1e1e30" stroke="#ec4899" stroke-width="1" />
+
+  <!-- Main TV Cabinet -->
+  <rect x="16" y="32" width="828" height="342" rx="28" fill="url(#tvBody)" stroke="url(#neonRim)" stroke-width="2.5" />
+
+  <!-- Screen Bezel -->
+  <rect x="33" y="45" width="674" height="312" rx="23" fill="#090912" stroke="#2d2d4a" stroke-width="2" />
+
+  <!-- CRT Screen Contents -->
+  <g clip-path="url(#screenClip)">
+    <!-- Screen Background -->
+    <rect x="38" y="50" width="664" height="302" fill="url(#screenBg)" />
+
+    <g class="screen-content">
+      <!-- Top Broadcast HUD Bar -->
+      <rect x="38" y="50" width="664" height="34" fill="#121326" fill-opacity="0.85" />
+      <line x1="38" y1="84" x2="702" y2="84" stroke="url(#neonRim)" stroke-width="1" stroke-opacity="0.6" />
+
+      <circle cx="62" cy="67" r="5" fill="#ec4899" filter="url(#glow)" class="rec-dot" />
+      <text x="74" y="71" class="mono" font-size="12" font-weight="700" fill="#f472b6">LIVE</text>
+      <text x="115" y="71" class="mono" font-size="12" fill="#94a3b8">CH-04 // PROFILE BROADCAST</text>
+
+      <!-- Signal Bars + Location -->
+      <text x="530" y="71" class="mono" font-size="11.5" fill="#38bdf8">HANOI, VN</text>
+      <rect x="618" y="69" width="4" height="5" rx="1" fill="#34d399" />
+      <rect x="625" y="66" width="4" height="8" rx="1" fill="#34d399" />
+      <rect x="632" y="63" width="4" height="11" rx="1" fill="#34d399" />
+      <rect x="639" y="60" width="4" height="14" rx="1" fill="#34d399" />
+      <text x="650" y="71" class="mono" font-size="11" fill="#34d399">100%</text>
+
+      <!-- Glitching Neon Header inside TV -->
+      <text x="60" y="122" class="mono glitch-c" font-size="24" font-weight="800" fill="#22d3ee">NGUYEN DUC TOAN</text>
+      <text x="60" y="122" class="mono glitch-p" font-size="24" font-weight="800" fill="#ec4899">NGUYEN DUC TOAN</text>
+      <text x="60" y="122" class="mono" font-size="24" font-weight="800" fill="#f8fafc" filter="url(#glow)">NGUYEN DUC TOAN</text>
+      <text x="315" y="121" class="mono" font-size="14" font-weight="600" fill="#a855f7">@ductoan6424</text>
+
+      <line x1="60" y1="134" x2="680" y2="134" stroke="#2d2d4a" stroke-dasharray="4 4" stroke-width="1" />
+
+      <!-- Info Rows -->
+      <text x="60" y="160" class="mono" font-size="13.5" fill="#ec4899" font-weight="700">▸ ROLE  :</text>
+      <text x="148" y="160" class="mono" font-size="13.5" fill="#e2e8f0">Fullstack Developer @ <tspan fill="#38bdf8" font-weight="700">Deveop</tspan></text>
+
+      <text x="60" y="186" class="mono" font-size="13.5" fill="#a855f7" font-weight="700">▸ EDU   :</text>
+      <text x="148" y="186" class="mono" font-size="13.5" fill="#e2e8f0">B.S. in IT — Thang Long University <tspan fill="#34d399">(Graduated 2026)</tspan></text>
+
+      <text x="60" y="212" class="mono" font-size="13.5" fill="#6366f1" font-weight="700">▸ BUILD :</text>
+      <text x="148" y="212" class="mono" font-size="13.5" fill="#e2e8f0">Monorepo Platforms &amp; Config-Driven React/TS UIs</text>
+
+      <text x="60" y="238" class="mono" font-size="13.5" fill="#ec4899" font-weight="700">▸ STACK :</text>
+      <text x="148" y="238" class="mono" font-size="13.5" fill="#cbd5e1">Next.js • React • TypeScript • Node.js • Python • Docker</text>
+
+      <text x="60" y="264" class="mono" font-size="13.5" fill="#a855f7" font-weight="700">▸ AI    :</text>
+      <text x="148" y="264" class="mono" font-size="13.5" fill="#cbd5e1">AI-Assisted Prototyping, Refactoring &amp; Automated Testing</text>
+
+      <text x="60" y="290" class="mono" font-size="13.5" fill="#6366f1" font-weight="700">▸ VIBE  :</text>
+      <text x="148" y="290" class="mono" font-size="13.5" fill="#cbd5e1">Gaming • Design Aesthetics • Building Cool Web Apps</text>
+
+      <!-- Terminal Prompt + Blinking Cursor -->
+      <text x="60" y="330" class="mono" font-size="13" fill="#34d399" font-weight="700">toan@dev-crt:~$</text>
+      <text x="190" y="330" class="mono" font-size="13" fill="#f8fafc">ship --fast --clean</text>
+      <rect x="352" y="317" width="9" height="15" rx="1.5" fill="#ec4899" class="blink" />
+
+      <!-- Animated Audio Visualizer / Equalizer Bars -->
+      <g transform="translate(612, 306)">
+        <rect x="0" y="0" width="8" height="28" rx="2" fill="url(#eqGrad)" class="eq1" />
+        <rect x="12" y="0" width="8" height="28" rx="2" fill="url(#eqGrad)" class="eq2" />
+        <rect x="24" y="0" width="8" height="28" rx="2" fill="url(#eqGrad)" class="eq3" />
+        <rect x="36" y="0" width="8" height="28" rx="2" fill="url(#eqGrad)" class="eq4" />
+        <rect x="48" y="0" width="8" height="28" rx="2" fill="url(#eqGrad)" class="eq5" />
+      </g>
+    </g>
+
+    <!-- Moving Scanline Beam -->
+    <rect x="38" y="50" width="664" height="54" fill="url(#beamGrad)" class="beam" />
+
+    <!-- Static CRT Scanlines Overlay -->
+    <rect x="38" y="50" width="664" height="302" fill="url(#scanlines)" />
+
+    <!-- Subtle Glass Reflection Highlight -->
+    <path d="M48 56 Q220 75 410 56 L680 56 Q694 56 694 70 L694 98 Q360 112 46 84 Z" fill="#ffffff" fill-opacity="0.03" />
+  </g>
+
+  <!-- Right Side Control Panel -->
+  <rect x="722" y="48" width="106" height="306" rx="16" fill="#11111e" stroke="#2a2a44" stroke-width="1.5" />
+
+  <!-- TV Brand Badge -->
+  <rect x="738" y="62" width="74" height="22" rx="6" fill="#1c1c30" stroke="url(#neonRim)" stroke-width="1" />
+  <text x="775" y="77" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#e2e8f0">DEV-CRT</text>
+
+  <!-- Dial 1: CH -->
+  <circle cx="775" cy="122" r="22" fill="#1c1c30" stroke="#6366f1" stroke-width="2" />
+  <circle cx="775" cy="122" r="15" fill="#121220" stroke="#3b3b5c" stroke-width="1" />
+  <line x1="775" y1="122" x2="786" y2="112" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" />
+  <text x="775" y="158" text-anchor="middle" class="mono" font-size="10" fill="#94a3b8">CHANNEL</text>
+
+  <!-- Dial 2: VOL -->
+  <circle cx="775" cy="196" r="22" fill="#1c1c30" stroke="#a855f7" stroke-width="2" />
+  <circle cx="775" cy="196" r="15" fill="#121220" stroke="#3b3b5c" stroke-width="1" />
+  <line x1="775" y1="196" x2="764" y2="186" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" />
+  <text x="775" y="232" text-anchor="middle" class="mono" font-size="10" fill="#94a3b8">VOLUME</text>
+
+  <!-- Speaker Grille -->
+  <rect x="740" y="248" width="70" height="4.5" rx="2" fill="#25253d" />
+  <rect x="740" y="258" width="70" height="4.5" rx="2" fill="#25253d" />
+  <rect x="740" y="268" width="70" height="4.5" rx="2" fill="#25253d" />
+  <rect x="740" y="278" width="70" height="4.5" rx="2" fill="#25253d" />
+  <rect x="740" y="288" width="70" height="4.5" rx="2" fill="#25253d" />
+
+  <!-- Power Button + Glowing LED -->
+  <rect x="740" y="312" width="70" height="26" rx="8" fill="#1b1b2e" stroke="#334155" stroke-width="1.2" />
+  <circle cx="755" cy="325" r="4.5" fill="#34d399" filter="url(#glow)" class="led" />
+  <text x="784" y="329" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#e2e8f0">PWR</text>
+</svg>
