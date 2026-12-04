@@ -106,7 +106,7 @@ const ductoan6424 = {
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" alt="Fire" width="28" height="28" /> GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ductoan6424&theme=tokyonight&fire=EC4899&ring=A855F7&currStreakNum=EC4899&sideNums=6366F1&hide_border=true&border_radius=12&v=3" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=ductoan6424&theme=tokyonight&fire=EC4899&ring=A855F7&currStreakNum=EC4899&sideNums=6366F1&hide_border=true&border_radius=12&v=4" alt="GitHub Streak" />
 </p>
 
 <br />
