@@ -82,7 +82,3 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ductoan6424&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </p>
 
-<!-- Footer Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:a855f7,100:6366f1&height=110&section=footer" width="100%" />
-</p>
