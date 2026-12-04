@@ -73,6 +73,10 @@
 
 ### 📊 GitHub Analytics
 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ductoan6424&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ductoan6424&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top Languages" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ductoan6424&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak" />
@@ -82,3 +86,7 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ductoan6424&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </p>
 
+<!-- Footer Wave -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:a855f7,100:6366f1&height=110&section=footer" width="100%" />
+</p>
