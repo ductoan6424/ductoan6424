@@ -75,5 +75,5 @@
 
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ductoan6424&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=ductoan6424&theme=tokyonight&hide_border=true&border_radius=12&v=2" alt="GitHub Streak" />
 </p>
