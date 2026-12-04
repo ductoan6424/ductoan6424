@@ -113,7 +113,7 @@ const ductoan6424 = {
 
 <!-- Animated Closing Quote -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1200&color=EC4899&center=true&vCenter=true&width=620&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%9C;Let's+build+something+awesome+together+%F0%9F%9A%80;Always+learning%2C+always+shipping+%E2%9C%A8" alt="Footer Typing SVG" />
+  <img src="https://streak-stats.demolab.com?user=DucToan6424&theme=tokyonight&fire=EC4899&ring=A855F7&currStreakNum=EC4899&sideNums=6366F1&hide_border=true&border_radius=12" alt="GitHub Streak" />
 </p>
 
 <!-- Animated Neon Wave Footer -->
