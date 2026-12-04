@@ -29,9 +29,3 @@ Fullstack Developer based in Hanoi, Vietnam — focused on building clean, scala
 
 ---
 
-#### GitHub Overview
-
-<p align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ductoan6424&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&hide_title=true" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ductoan6424&layout=compact&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e&hide_title=true" alt="Top Languages" />
-</p>
