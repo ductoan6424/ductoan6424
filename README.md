@@ -24,11 +24,10 @@
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="28" height="28" /> About Me
 
-- 🚀 Currently working as a **Fullstack Developer at Deveop**, building a full-stack, multi-application business operations platform in a monorepo (logistics, inventory, order management, and project tracking).
-- 🎨 Crafting reusable, configuration-driven **React & TypeScript** interfaces (table, Kanban, hierarchy, form, and detail views).
-- 🤖 Leveraging **AI-assisted development** for prototyping, refactoring, and automated testing.
-- 🎓 Graduated with a **B.S. in Information Technology** from **Thang Long University** *(2022 – 2026)*.
-- 🎮 When I'm not coding, I enjoy **gaming**, exploring **design aesthetics**, and building cool web apps with friends.
+<!-- Simulated Retro-Neon TV Intro -->
+<p align="center">
+  <img src="./tv-intro.svg" alt="Nguyen Duc Toan Retro TV Intro" width="100%" />
+</p>
 
 <details>
   <summary>⚡ <b>Click to inspect <code>developer.ts</code></b></summary>
@@ -41,9 +40,9 @@ const ductoan6424 = {
   education: "B.S. in Information Technology — Thang Long University (Graduated 2026)",
   location: "Hanoi, Vietnam",
   focus: [
-    "Monorepo Full-Stack Platforms",
-    "Configuration-Driven React & TypeScript UIs",
-    "AI-Assisted Engineering & Automated Testing",
+    "Monorepo Full-Stack Platforms (Logistics, Inventory, Orders & Project Tracking)",
+    "Configuration-Driven React & TypeScript UIs (Table, Kanban, Hierarchy, Form, Detail)",
+    "AI-Assisted Prototyping, Debugging, Refactoring & Automated Testing",
   ],
   interests: ["Web Apps", "New Frameworks", "Design Aesthetics", "Gaming"],
 };
@@ -106,7 +105,7 @@ const ductoan6424 = {
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" alt="Fire" width="28" height="28" /> GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ductoan6424&theme=tokyonight&fire=EC4899&ring=A855F7&currStreakNum=EC4899&sideNums=6366F1&hide_border=true&border_radius=12&v=4" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=DucToan6424&theme=tokyonight&fire=EC4899&ring=A855F7&currStreakNum=EC4899&sideNums=6366F1&hide_border=true&border_radius=12" alt="GitHub Streak" />
 </p>
 
 <br />
