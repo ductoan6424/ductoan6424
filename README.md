@@ -73,21 +73,6 @@
 
 ### 📊 GitHub Analytics
 
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details" />
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Language" />
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per Language" />
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ductoan6424&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak" />
